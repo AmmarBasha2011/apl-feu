@@ -1,20 +1,20 @@
 {
-  "name": "feu",
-  "package": "feu",
-  "version": "1.0.0",
-  "title": "مكتبة feu — مكتبة feu للغة APL للغة APL",
-  "description": "مكتبة feu للغة APL. كلمات عربية للغة APL تلف حزمة feu.",
-  "entry": "feu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "feu"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "feu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-feu"
+ "name": "feu",
+ "package": "feu",
+ "version": "1.0.0",
+ "title": "مكتبة feu للغة APL",
+ "description": "مكتبة feu للغة APL. كلمات عربية للغة APL تلف حزمة feu.",
+ "entry": "feu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "feu"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "feu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-feu"
 }
