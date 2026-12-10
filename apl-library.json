@@ -3,7 +3,7 @@
  "package": "feu",
  "version": "1.0.0",
  "title": "مكتبة feu للغة APL",
- "description": "مكتبة feu للغة APL. كلمات عربية للغة APL تلف حزمة feu.",
+ "description": "إدارة إصدارات الحزم عبر إصدارات بايثون بأسماء عربية: مصادقة GitHub وملخّص المستودعات.",
  "entry": "feu_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
